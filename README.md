@@ -1,16 +1,38 @@
-## Hi there 👋
+# Marco De Rossi
 
-<!--
-**marcoderossi-hash/marcoderossi-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Linux System Administrator | IT Infrastructure & Networking**
 
-Here are some ideas to get you started:
+INFN – National Institute for Nuclear Physics, Rome, Italy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I am an IT professional working at the Computing and Network Service of INFN Rome, with a focus on Linux system administration, IT infrastructure, networking, security, service reliability and automation.
+
+## Technical expertise
+
+| Area | Technologies and skills |
+| --- | --- |
+| Operating systems | Linux, Rocky Linux, RHEL-based systems |
+| Scripting and automation | Bash, Python, Perl |
+| Network services | DNS, DHCP, TCP/IP, SNMP |
+| Identity and access management | LDAP, OpenAFS |
+| Monitoring and diagnostics | Grafana, system and service monitoring, log analysis |
+| Infrastructure security | TLS, X.509 certificates, system hardening |
+| System services | CUPS, systemd, mail services |
+| Software maintenance | RPM packaging, patch development, functional testing |
+
+## Areas of interest
+
+- Linux systems and infrastructure administration
+- Network and service reliability
+- Infrastructure security and troubleshooting
+- System automation and operational efficiency
+- Open-source software maintenance and contributions
+- Technical documentation and reproducible testing
+
+## Professional affiliation
+
+**INFN – National Institute for Nuclear Physics**  
+Rome Division – Computing and Network Service
+
+[www.roma1.infn.it](https://www.roma1.infn.it/)
